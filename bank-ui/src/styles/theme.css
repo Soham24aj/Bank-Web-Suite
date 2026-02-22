@@ -1,0 +1,36 @@
+:root {
+  --bg-page: #f2f4f8;
+  --primary: #e72b3b;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --border-light: #e5e7eb;
+
+  --radius-card: 16px;
+  --shadow-card: 0 12px 30px rgba(0,0,0,0.08);
+  --shadow-soft: 0 10px 26px rgba(0,0,0,0.06);
+}
+
+/* Page wrapper */
+.page {
+  background-color: var(--bg-page);
+  min-height: 100vh;
+  padding: 48px 0 96px;
+}
+
+/* Bank cards */
+.card-bank {
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  border: none;
+}
+
+.card-soft {
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  border: none;
+}
+
+/* Muted text helper */
+.text-muted-custom {
+  color: var(--text-muted);
+}

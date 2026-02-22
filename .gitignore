@@ -1,0 +1,17 @@
+# Maven
+/target/
+
+# Logs
+*.log
+
+# IDE files
+/.idea/
+/.metadata/
+*.iml
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
